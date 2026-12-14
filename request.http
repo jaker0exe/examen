@@ -1,5 +1,5 @@
-@urlBase = http://127.0.0.1:8000
-@token = 123456789
+@urlBase = https://examen-np50.onrender.com
+@token = poner_token_proporcionado
 
 ### 1. Iniciar sesión (obtener token)
 # @name peticionLogin
@@ -7,8 +7,8 @@ POST {{urlBase}}/login/
 Content-Type: application/json
 
 {
-  "nombre": "admin",
-  "contrasena": "admin123"
+  "nombre": "edgardo",
+  "contrasena": "edgardo123"
 }
 
 ### 2. Multiplicar matrices compatibles (requiere token)
