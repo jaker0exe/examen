@@ -1,0 +1,33 @@
+@urlBase = http://127.0.0.1:8000
+@token = 123456789
+
+### 1. Iniciar sesión (obtener token)
+# @name peticionLogin
+POST {{urlBase}}/login/
+Content-Type: application/json
+
+{
+  "nombre": "admin",
+  "contrasena": "admin123"
+}
+
+### 2. Multiplicar matrices compatibles (requiere token)
+POST {{urlBase}}/multiplica
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "matriz_a": [
+    [1, 2, 3],
+    [4, 5, 6]
+  ],
+  "matriz_b": [
+    [7, 8],
+    [9, 10],
+    [11, 12]
+  ]
+}
+
+### 3. Obtener datos del usuario autenticado (requiere token)
+GET {{urlBase}}/credenciales
+Authorization: Bearer {{token}}
