@@ -6,7 +6,6 @@ from fastapi import HTTPException, status
 
 load_dotenv()
 
-
 def obtener_bd():
     try:
         return pymysql.connect(

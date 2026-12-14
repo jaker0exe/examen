@@ -1,7 +1,7 @@
 @urlBase = https://examen-np50.onrender.com
 @token = poner_token_proporcionado
 
-### 1. Iniciar sesión (obtener token)
+# 1. Iniciar sesión (obtener token)
 # @name peticionLogin
 POST {{urlBase}}/login/
 Content-Type: application/json
@@ -11,7 +11,7 @@ Content-Type: application/json
   "contrasena": "edgardo123"
 }
 
-### 2. Multiplicar matrices compatibles (requiere token)
+# 2. Multiplicar matrices compatibles (requiere token)
 POST {{urlBase}}/multiplica
 Content-Type: application/json
 Authorization: Bearer {{token}}
@@ -28,6 +28,6 @@ Authorization: Bearer {{token}}
   ]
 }
 
-### 3. Obtener datos del usuario autenticado (requiere token)
+# 3. Obtener datos del usuario autenticado (requiere token)
 GET {{urlBase}}/credenciales
 Authorization: Bearer {{token}}
